@@ -91,12 +91,12 @@
       availableJobs: {}
     - type: StationSpawning
 
-- type: entity # Goobstation - NTR
-  id: BaseStationNtrTasks
-  abstract: true
-  components:
-  - type: NtrTaskDatabase
-  - type: NtrBankAccount
+# - type: entity # Goobstation - NTR # Dumont
+#   id: BaseStationNtrTasks
+#   abstract: true
+#   components:
+#   - type: NtrTaskDatabase
+#   - type: NtrBankAccount
 
 - type: entity
   id: BaseStationRecords

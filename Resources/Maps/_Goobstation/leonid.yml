@@ -103225,13 +103225,13 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -69.5,-55.5
       parent: 2
-- proto: ComputerNTRTasks
-  entities:
-  - uid: 16743
-    components:
-    - type: Transform
-      pos: -33.5,-17.5
-      parent: 2
+# - proto: ComputerNTRTasks # Dumont
+#   entities:
+#   - uid: 16743
+#     components:
+#     - type: Transform
+#       pos: -33.5,-17.5
+#       parent: 2
 - proto: ComputerPowerMonitoring
   entities:
   - uid: 2554

@@ -54,7 +54,7 @@
     - BaseStationCargo
     - BaseStationJobsSpawning
     - BaseStationRecords
-    - BaseStationNtrTasks
+    # - BaseStationNtrTasks # Dumont
     - BaseStationArrivals
     - BaseStationGateway
     - BaseStationShuttles
